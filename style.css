@@ -1,0 +1,47 @@
+footer {
+    padding: 20px;
+    background-color: rgb(92, 89, 143);
+    color: white;
+    font-weight: bold;
+    text-align: center;
+}
+
+ul {
+    margin: 0;
+    padding: 10px;
+    background-color: rgb(51, 57, 80);
+    overflow: hidden;
+    list-style-type: none;
+}
+
+ul li {
+    float: left;
+    width: 100px;
+}
+
+ul li a {
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+body {
+    background-color: rgb(230, 233, 238);
+}
+
+.formulario {
+    width: 500px;
+    padding: 20px;
+}
+
+ul h2 {
+    color:chartreuse;
+}
+
+.cistell {
+    float: right;
+}
+
+ul.nav-list {
+    background-color: rgb(74, 83, 117);
+}
